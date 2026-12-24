@@ -18,9 +18,9 @@
 ## 二、获取源码
 
 ```bash
-# Gitee 仓库
-git clone https://gitee.com/yjf-lostfound/javaee-cd-2026-24110741034-lijinfu.git
-cd javaee-cd-2026-24110741034-lijinfu
+# 使用课程提交仓库地址克隆（Gitee 仓库名：device-monitor / javaee-cd-2026-24110741034-lijinfu，同一份代码）
+git clone https://gitee.com/yjf-lostfound/device-monitor.git
+cd device-monitor
 ```
 
 工程根目录结构：
