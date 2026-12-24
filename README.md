@@ -33,6 +33,16 @@
 
 数据库连接可通过环境变量 `DB_URL`、`DB_USER`、`DB_PASSWORD` 覆盖；未设置时回退到教学默认值，样例见 `config/db.properties.example`。
 
+## 项目文档
+
+| 文档 | 内容 |
+| --- | --- |
+| [需求文档.md](./需求文档.md) | 背景与目标、范围、角色权限、功能需求与验收标准、业务规则、非功能需求 |
+| [架构与数据库文档.md](./架构与数据库文档.md) | 分层架构与包职责、请求映射、关键流程、数据库表设计与 DDL、资源管理 |
+| [AI_LOG.md](./AI_LOG.md) | AI 辅助开发日志：每阶段提示要点、AI 产出、人工核验与修改 |
+| [DEPLOY.md](./DEPLOY.md) | 部署文档：环境前提、初始化、构建、部署、验证、FAQ |
+| [实验报告/](./实验报告) | 实验一至实验八报告（提交版） |
+
 ## 部署方式
 
 从零复现的完整步骤（环境前提、获取源码、初始化、构建、部署、验证、故障分支）见部署文档：
@@ -48,6 +58,9 @@ SmartDeviceMonitor/
 ├── pom.xml
 ├── README.md
 ├── DEPLOY.md
+├── 需求文档.md
+├── 架构与数据库文档.md
+├── AI_LOG.md
 ├── sql/init.sql
 ├── config/db.properties.example
 ├── scripts/verify-deploy.ps1

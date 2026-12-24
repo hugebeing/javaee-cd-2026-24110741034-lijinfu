@@ -19,8 +19,8 @@
 
 ```bash
 # Gitee 仓库
-git clone https://gitee.com/yjf-lostfound/smart-device-monitor.git
-cd smart-device-monitor
+git clone https://gitee.com/yjf-lostfound/javaee-cd-2026-24110741034-lijinfu.git
+cd javaee-cd-2026-24110741034-lijinfu
 ```
 
 工程根目录结构：
