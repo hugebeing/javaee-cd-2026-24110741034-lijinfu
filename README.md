@@ -42,6 +42,7 @@
 | [AI_LOG.md](./AI_LOG.md) | AI 辅助开发日志：每阶段提示要点、AI 产出、人工核验与修改 |
 | [DEPLOY.md](./DEPLOY.md) | 部署文档：环境前提、初始化、构建、部署、验证、FAQ |
 | [实验报告/](./实验报告) | 实验一至实验八报告（提交版） |
+| [答辩材料/智能设备监控系统-课程设计答辩.pptx](./答辩材料/智能设备监控系统-课程设计答辩.pptx) | 课程设计答辩演示文稿（全稿背景统一版） |
 
 ## 部署方式
 
@@ -61,6 +62,7 @@ SmartDeviceMonitor/
 ├── 需求文档.md
 ├── 架构与数据库文档.md
 ├── AI_LOG.md
+├── 答辩材料/智能设备监控系统-课程设计答辩.pptx
 ├── sql/init.sql
 ├── config/db.properties.example
 ├── scripts/verify-deploy.ps1
